@@ -1,0 +1,54 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  justify-content: center;
+}
+.destination-search-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 80%;
+  max-width: 1140px;
+}
+.heading {
+  text-align: center;
+  color: #252627;
+  font-family: 'Roboto';
+  font-size: 40px;
+  font-weight: 700;
+  margin-top: 48px;
+  margin-bottom: 32px;
+  margin-left: 15px;
+}
+.search-input-container {
+  color: #0f172a;
+  background-color: #f1f5f9;
+  font-family: 'Open-Sans';
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  outline: none;
+}
+.search-icon {
+  height: 14px;
+  width: 14px;
+}
+.destination-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 48px;
+  padding-left: 0px;
+}
+
+@media screen and (min-width: 768px) {
+  .destination-search-container {
+    align-items: flex-start;
+  }
+  .heading {
+    margin-top: 96px;
+  }
+  .destination-list {
+    justify-content: flex-start;
+  }
+}
